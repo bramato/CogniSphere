@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use or discuss this architecture, please cite the research report in preferred-citation."
+title: "Cognisphere: A Shared-Cognition Architecture for Concurrent Language-Model Systems"
+type: dataset
+authors:
+  - family-names: Bramato
+    given-names: Marco
+version: 0.1.0
+date-released: "2026-08-17"
+license: CC-BY-4.0
+repository: "https://github.com/bramato/CogniSphere"
+url: "https://github.com/bramato/CogniSphere"
+abstract: >-
+  Cognisphere is a versioned research-documentation corpus for a
+  technology-agnostic architectural proposal in which one logical Mind
+  dynamically creates temporary concurrent Cognitive Processes, coordinates
+  them through receiver-specific awareness, preserves provenance and applicable
+  evidence lineage, and consolidates episodic experience into durable knowledge.
+keywords:
+  - language models
+  - cognitive architecture
+  - multi-agent systems
+  - shared cognition
+  - orchestration
+  - memory
+  - provenance
+preferred-citation:
+  type: report
+  status: preprint
+  authors:
+    - family-names: Bramato
+      given-names: Marco
+  title: "Cognisphere: A Shared-Cognition Architecture for Concurrent Language-Model Systems"
+  year: 2026
+  version: 0.1.0
+  repository: "https://github.com/bramato/CogniSphere"
+  url: "https://github.com/bramato/CogniSphere/blob/main/paper/cognisphere-position-paper.md"
